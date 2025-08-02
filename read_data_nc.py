@@ -11,5 +11,7 @@ print('Dimensiones:', root.dimensions)
 for k in root.dimensions.keys():
     dim=root.dimensions[k]
     print('\t',dim.name,':',dim.size)
-claves=root.variables.keys()
-print(claves)
+print('Variables')
+for k in root.variables.keys():
+    print(k, root.variables[k].shape)
+
